@@ -1,0 +1,17 @@
+# Ambiente virtual
+venv/
+__pycache__/
+*.pyc
+
+# Configurações do VS Code
+.vscode/
+
+# Outros arquivos temporários
+*.log
+.DS_Store
+
+# Arquivo .cvs
+microdados_ed_basica_2024.csvmicrodados_ed_basica_2024.csv
+*.csv
+*.csv
+data/
